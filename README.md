@@ -10,7 +10,7 @@
 - 超级计算器 / Smart Calculator：独立中英文隐私政策，App Store ID 1322880549。
 - 文件匣 / FileNook（旧名文件夹 / Folder）：简体中文、繁体中文、英文、日语、韩语隐私政策与使用条款，App Store ID 1563518405。区分已发布旧版与 3.0.0；3.0.0 正式版默认启用 Firebase 统计与崩溃诊断，免费版使用 Google 广告。
 - 声页 / Shengye：中文、英文、日语、韩语、西班牙语隐私政策，App Store ID 1241562587。当前政策 1.4 说明本地录音、设备端转文字、可选 iCloud、广告、购买、删除，以及不依赖广告资格的 Firebase 产品统计；Crashlytics / Performance 继续停用。
-- 网站隐私：说明本站无主动广告/分析脚本，以及 GitHub Pages 的安全日志。
+- 网站隐私：说明本站无主动广告/分析脚本，以及腾讯云托管时的必要网络与安全处理。
 - 旧 /en/privacy/、/zh/privacy/ 保留为兼容页，明确适用软件，复用政策正文。
 - 旧媒体指南与通用使用条款已移除；新的使用条款只放在本应用路径下，不将旧链接重定向到另一款软件。
 
@@ -25,7 +25,7 @@
 | _layouts/、_includes/ | 页面结构；政策与旧兼容页复用同一正文 |
 | assets/css/site.css | 响应式、深浅色、键盘焦点与打印样式 |
 
-使用原有 GitHub Pages + Jekyll；发布源为既有默认分支 gh-pages，不另建分支。自定义域名为 apps.vanto.space，baseurl 为空。平台目录及其它应用政策用 Markdown，不依赖 JavaScript；Vanto 为独立静态 HTML 产品站，仅使用本地语言切换、商店链接与复制脚本。全站不加载外部字体或统计 SDK。
+使用 Jekyll 生成静态站，GitHub 默认分支 gh-pages 为内容源与备用构建；正式域名 apps.vanto.space 由腾讯云广州服务器托管，baseurl 为空。平台目录及其它应用政策用 Markdown，不依赖 JavaScript；Vanto 为独立静态 HTML 产品站，仅使用本地语言切换、商店链接与复制脚本。全站不加载外部字体或统计 SDK。
 
 ## Vanto 官网同步
 
@@ -40,16 +40,16 @@
 1. 以软件实际实现为依据更新 docs/privacy-inventory.md，不把计划中的控制写成已实现。
 2. 同时更新文档全部已支持语言的正文、日期、政策版本和 CHANGELOG.md。版本功能变更先核对源码和线上版本，避免混写。
 3. 使用现代 Ruby（建议 3.3+）运行 bundle install、bundle exec jekyll build 和 bundle exec ruby scripts/check_site.rb。
-4. 只有获得部署授权才提交并推送 gh-pages；等待 GitHub Pages 构建成功。
-5. 验证正式域名的政策及旧链接、语言切换和 404 状态。默认不生成布局预览或执行布局检查。
+4. 只有获得部署授权才提交并推送 gh-pages；按 [腾讯云部署说明](deployment/README.md) 发布同一构建。GitHub Pages 构建成功不代表正式服务器已更新。
+5. 验证正式域名的政策及旧链接、语言切换、资源、HTTPS 和 404 状态。默认不生成布局预览或执行布局检查。
 6. App Store Connect 的隐私网址使用相应软件的独立地址；未翻译语言回退英文版。App 内入口应指向同一地址。
 
-正式 URL 不包含 /app.github.io。旧 GitHub Pages 项目地址由 GitHub 转向自定义域名，发布后需验证深层链接。网页政策、App 隐私清单、App Store 隐私标签和实际授权流程是不同事项，需分别核对。
+正式 URL 不包含 /app.github.io。GitHub Pages 的备用产物保留原自定义域名配置以支持回滚，日常发布不修改 DNS。网页政策、App 隐私清单、App Store 隐私标签和实际授权流程是不同事项，需分别核对。
 
 ## 域名配置
 
-- 腾讯云 DNSPod：只新增 `apps` 的 CNAME，指向 `kumamon7074.github.io`，默认线路，TTL 600；不修改根域名、www、邮件或 API 解析。
-- GitHub Pages：Custom domain 与仓库 `CNAME` 均为 `apps.vanto.space`；HTTPS 证书就绪后启用 Enforce HTTPS。
+- 腾讯云 DNSPod：`apps` 的 A 记录指向 `1.12.226.45`，默认线路，TTL 600；不修改根域名、www、邮件或 API 解析。原 CNAME `kumamon7074.github.io` 仅用于回滚。
+- 腾讯云 Caddy：仅新增 `apps.vanto.space` 站点块，独立静态目录，自动 HTTPS；公共页脚展示既有网站备案号。GitHub 的 Custom domain、仓库 `CNAME` 与站点正式域名保持一致。
 - `_config.yml` 的 `url` 与 CNAME 保持一致；站内链接使用 `relative_url`，canonical / hreflang / sitemap 使用 `absolute_url`，不单独硬编码域名。
 - 更换商店地址前，确认正式 HTTPS 地址、语言切换、CSS 和旧地址跳转正常。网页发布不会自动修改商店后台配置。
 

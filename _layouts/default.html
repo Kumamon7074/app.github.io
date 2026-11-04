@@ -42,6 +42,7 @@
       <a href="{{ ui.site_privacy | relative_url }}">{{ ui.website_privacy }}</a>
     </nav>
     <p>{{ ui.separate }}</p>
+    {% if site.icp_number %}<p><a href="https://beian.miit.gov.cn/" rel="noopener noreferrer" target="_blank">{{ site.icp_number }}</a></p>{% endif %}
   </footer>
 </body>
 </html>

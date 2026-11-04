@@ -9,7 +9,7 @@ translation: /en/site-privacy/
   <p class="lede">本说明仅涉及访问网站，不替代各 App 的隐私政策。</p>
 </header>
 <article class="prose" markdown="1">
-更新日期：2026 年 10 月 7 日。
+更新日期：2026 年 11 月 4 日。
 
 ## 阅读页面
 
@@ -17,7 +17,7 @@ translation: /en/site-privacy/
 
 Vanto 的产品与帮助页面使用少量本地脚本切换语言、选择 App Store 地址和复制示例。手选语言仅保存在当前浏览器的本地存储中；浏览器语言可能用于选择页面与商店地区，不发送给统计服务。关闭 JavaScript 后仍可阅读页面。
 
-本站由 **GitHub Pages** 托管。GitHub 会为安全目的记录访客 IP 地址，无论访客是否登录。请参阅 [GitHub Pages 数据收集说明](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) 和 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。这与网站主动添加访问分析不同。
+本站正式域名由**腾讯云中国广州服务器**托管。提供网页需要处理 IP 地址、请求头等连接信息；为提供服务、维护运行和安全，可能处理必要的运行与安全信息，这与访问分析不同。可参阅[腾讯云隐私保护声明](https://cloud.tencent.com/document/product/301/11470)。GitHub 用于公开源码维护和备用构建，不再承载正式域名的主要访问。
 
 ## 外部链接与联系
 

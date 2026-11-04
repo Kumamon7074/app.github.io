@@ -9,7 +9,7 @@ translation: /zh/site-privacy/
   <p class="lede">This notice concerns visits to this website, not data handled by an app.</p>
 </header>
 <article class="prose" markdown="1">
-Updated: October 7, 2026.
+Updated: November 4, 2026.
 
 ## Reading these pages
 
@@ -17,7 +17,7 @@ This is a static website. We do not add advertising, visitor-analytics scripts, 
 
 Vanto's product and help pages use a small local script for language selection, App Store links, and copying examples. Your chosen language is saved only in this browser's local storage. Browser language may select a page or App Store region; we do not send it to an analytics service. These pages remain readable without JavaScript.
 
-The site is hosted by **GitHub Pages**. GitHub records visitors' IP addresses for security purposes, even when they are not signed in. See [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This hosting activity is distinct from analytics we choose to add.
+The public site is hosted on **Tencent Cloud in Guangzhou, China**. Serving pages requires processing connection information such as your IP address and request headers. Necessary operational and security information may be processed to provide and protect the service; this is separate from visitor analytics. See the [Tencent Cloud Privacy Policy](https://cloud.tencent.com/document/product/301/11470). GitHub is used to maintain the public source and a standby build, rather than to serve the primary website.
 
 ## Links and contact
 
