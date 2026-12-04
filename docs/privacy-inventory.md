@@ -53,6 +53,14 @@ App Store ID 1563518405，bundle ID `com.macrzhou.folder`。应用工程 `/Users
 
 旧版政策段只写能从历史代码和已发布功能说明确认的类别：Google Drive、媒体投送、月/年订阅，以及可能不同的 Firebase/广告行为。OAuth 令牌实际留存、第三方后台保留期限、各版本精确 SDK 配置未经核实，不编造承诺。2026-09-19 增补繁体中文、日语、韩语政策和条款；五语言共用现有数据边界。App Store Connect 的隐私 URL、隐私标签和商品文案须在发布新版时另行核对；网页发布不等于商店后台已更新。当前应用默认启用统计不等于已满足所有发行地区的同意要求，发布前须独立核查。
 
+## 工迹
+
+iPhone 应用 `com.macrzhou.gongji`，App Store ID 6813850865。依据工迹 `Gongji/Services/AppTelemetry.swift`、`Gongji/Info.plist`、`Gongji/App/ExportAccess.swift` 和拍摄、交付及存储实现编写。
+
+- 本机保存照片、项目、拍摄位置和 PDF。主动导入、相册写入、定位和听写分别使用对应系统功能。Apple 地图服务处理地址和附近地点查询。
+- 正式版默认启用 Firebase Analytics 和 Crashlytics。自定义事件仅固定类别和计数，不向 Firebase 传送照片、位置、报告或表单内容。无广告。StoreKit 管理订阅，本机钥匙串记录免费额度。
+- `/zh/app/gongji/privacy/` 与 `/en/app/gongji/privacy/` 为政策，去掉末尾 `privacy/` 即为同语言帮助页。
+
 ## 网站
 
 正式域名 apps.vanto.space 使用腾讯云广州服务器，GitHub 保留公开源码和备用构建，既有搜索验证文件保留。系统字体、本地 CSS、无主动统计、无表单/账户。中英文网站隐私说明区分网络运行与安全所需处理和访问分析；公共页脚展示 vanto.space 已有网站备案号，不能将其用作计算器 APP 备案号。

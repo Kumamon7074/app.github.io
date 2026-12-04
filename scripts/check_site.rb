@@ -23,6 +23,8 @@ expected = %w[index.html zh/index.html en/privacy/index.html zh/privacy/index.ht
   ja/app/shengye/privacy/index.html ko/app/shengye/privacy/index.html es/app/shengye/privacy/index.html
   en/app/folder/terms/index.html zh/app/folder/terms/index.html
   zh-Hant/app/folder/terms/index.html ja/app/folder/terms/index.html ko/app/folder/terms/index.html
+  en/app/gongji/index.html zh/app/gongji/index.html
+  en/app/gongji/privacy/index.html zh/app/gongji/privacy/index.html
   en/site-privacy/index.html
   zh/site-privacy/index.html 404.html]
 expected.each { |path| abort "Missing page: #{path}" unless File.file?(File.join(output, path)) }
@@ -168,5 +170,16 @@ translations.each do |translation|
   end
 end
 abort 'Shengye translations have different dates or versions' unless policy_metadata.uniq.length == 1 && policy_metadata.first == ['2026-09-23', '1.4']
+%w[en zh].each do |language|
+  base = "#{language}/app/gongji/"
+  other = language == 'en' ? 'zh' : 'en'
+  guide = documents.fetch(File.join(output, base, 'index.html'))
+  policy = documents.fetch(File.join(output, base, 'privacy/index.html'))
+  abort "Missing Gongji policy link: #{language}" unless guide.at_css("main a[href='/#{base}privacy/']")
+  abort "Missing Gongji guide link: #{language}" unless policy.at_css("article a[href='/#{base}']")
+  abort "Wrong Gongji policy language: #{language}" unless policy.at_css("link[hreflang='#{other}']")&.[]('href') == "#{origin}/#{other}/app/gongji/privacy/"
+  abort "Wrong Gongji policy scope: #{language}" unless policy.at_css('article').text.include?('com.macrzhou.gongji')
+end
+
 puts "Site checks passed: #{documents.length} pages, unified identity/email, five-language policies, internal links/anchors, reciprocal hreflang, policy reuse and no scripts."
 abort 'Vanto export checks failed' unless system('python3', File.join(root, 'scripts/check_vanto.py'))

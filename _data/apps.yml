@@ -51,3 +51,16 @@
   policy:
     en: /en/app/shengye/privacy/
     zh: /zh/app/shengye/privacy/
+- id: gongji
+  name:
+    en: Gongji
+    zh: 工迹
+  description:
+    en: Watermarked site photos, project stages, and PDF reports.
+    zh: 现场水印拍照、项目阶段整理与 PDF 报告。
+  policy:
+    en: /en/app/gongji/privacy/
+    zh: /zh/app/gongji/privacy/
+  support:
+    en: /en/app/gongji/
+    zh: /zh/app/gongji/

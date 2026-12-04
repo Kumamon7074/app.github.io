@@ -1,0 +1,15 @@
+- id: local
+  en: On-device data
+  zh: 本机资料
+- id: permissions
+  en: Capture and permissions
+  zh: 拍摄与权限
+- id: services
+  en: Analytics and subscriptions
+  zh: 统计和订阅
+- id: control
+  en: Sharing and deletion
+  zh: 分享与删除
+- id: contact
+  en: Contact
+  zh: 联系我们
