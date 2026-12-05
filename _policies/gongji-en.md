@@ -8,8 +8,8 @@ lang: en
 permalink: /en/app/gongji/privacy/
 translation_group: gongji-privacy
 sections: gongji_policy_sections
-updated: "2026-12-04"
-policy_version: "1.0"
+updated: "2026-12-05"
+policy_version: "1.1"
 description: How Gongji handles site photos, capture locations, subscriptions, and diagnostics.
 ---
 <div class="summary-box" markdown="1">
@@ -22,7 +22,7 @@ This policy covers Gongji for iPhone (`com.macrzhou.gongji`) from the Vanto team
 
 ## Capture and permissions {#permissions}
 
-Gongji uses the camera to take site photos. With a location watermark enabled, it obtains your current location while the viewfinder is active. Apple's location and map services handle address lookup and nearby search, which may send a query location and search terms to Apple. Gongji imports only the images you select in the system picker and asks for permission to add images to Photos when needed. The microphone is used when you start dictation. Speech is transcribed on-device, and Gongji keeps no recording. You can review permissions in iPhone Settings.
+Initial setup requires camera and location access. Gongji uses the camera to take site photos. With a location watermark enabled, it obtains your current location while the viewfinder is active. Apple's location and map services handle address lookup and nearby search, which may send a query location and search terms to Apple. Gongji imports only the images you select in the system picker and asks for permission to add images to Photos when needed. The microphone is used when you start dictation. Speech is transcribed on-device, and Gongji keeps no recording. You can review permissions in iPhone Settings.
 
 ## Analytics and subscriptions {#services}
 

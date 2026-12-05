@@ -120,3 +120,35 @@ es:
   contents: Contenido
   effective: Vigencia y actualización
   version: Versión del documento
+de:
+  team: Vanto-Team
+  brand: Apps und Datenschutz
+  skip: Zum Inhalt
+  navigation: Hauptnavigation
+  apps: Apps (Englisch)
+  home: /
+  language: Sprache
+  footer: Weitere Links
+  contact: Kontakt
+  website_privacy: Datenschutz der Website (Englisch)
+  site_privacy: /en/site-privacy/
+  separate: Für jede App gilt eine eigene Datenschutzerklärung.
+  contents: Inhalt
+  effective: Stand
+  version: Version
+pt-BR:
+  team: Equipe Vanto
+  brand: Apps e privacidade
+  skip: Ir para o conteúdo
+  navigation: Navegação principal
+  apps: Apps (inglês)
+  home: /
+  language: Idioma
+  footer: Links do rodapé
+  contact: Contato
+  website_privacy: Privacidade do site (inglês)
+  site_privacy: /en/site-privacy/
+  separate: Cada app tem sua própria política de privacidade.
+  contents: Índice
+  effective: Atualização
+  version: Versão

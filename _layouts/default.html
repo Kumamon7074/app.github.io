@@ -1,5 +1,6 @@
 {% assign language = page.lang | default: 'en' %}
-{% assign ui = site.data.ui[language] %}
+{% assign ui_lang = page.ui_lang | default: language %}
+{% assign ui = site.data.ui[ui_lang] %}
 {% assign translations = site.data.translations[page.translation_group] %}
 <!doctype html>
 <html lang="{{ language }}">

@@ -1,7 +1,7 @@
 ---
 title: 工迹使用帮助
 lang: zh
-translation: /en/app/gongji/
+translation_group: gongji-guide
 description: 拍水印照片、整理项目和交付 PDF 报告。
 ---
 <header class="page-heading">

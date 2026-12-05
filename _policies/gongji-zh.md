@@ -8,8 +8,8 @@ lang: zh
 permalink: /zh/app/gongji/privacy/
 translation_group: gongji-privacy
 sections: gongji_policy_sections
-updated: "2026-12-04"
-policy_version: "1.0"
+updated: "2026-12-05"
+policy_version: "1.1"
 description: 工迹如何处理现场照片、拍摄定位、订阅和诊断数据。
 ---
 <div class="summary-box" markdown="1">
@@ -22,7 +22,7 @@ description: 工迹如何处理现场照片、拍摄定位、订阅和诊断数�
 
 ## 拍摄与权限 {#permissions}
 
-相机用于现场拍摄。启用地点水印后，在前台取景时获取实时位置；地址解析和附近地点搜索由 Apple 的定位与地图服务处理，可能发送查询位置和搜索词。导入时只读取你在系统选择器中选中的照片。保存成片到相册时申请添加照片权限。主动使用听写时才启用麦克风，语音在设备上转成文字，工迹不保存录音。权限可在 iPhone 的设置中调整。
+首次使用需允许相机和定位权限。相机用于现场拍摄。启用地点水印后，在前台取景时获取实时位置；地址解析和附近地点搜索由 Apple 的定位与地图服务处理，可能发送查询位置和搜索词。导入时只读取你在系统选择器中选中的照片。保存成片到相册时申请添加照片权限。主动使用听写时才启用麦克风，语音在设备上转成文字，工迹不保存录音。权限可在 iPhone 的设置中调整。
 
 ## 统计和订阅 {#services}
 

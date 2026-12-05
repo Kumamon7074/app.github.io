@@ -1,7 +1,7 @@
 ---
 title: Gongji User Guide
 lang: en
-translation: /zh/app/gongji/
+translation_group: gongji-guide
 description: Capture watermarked site photos, organize projects, and deliver PDF reports.
 ---
 <header class="page-heading">

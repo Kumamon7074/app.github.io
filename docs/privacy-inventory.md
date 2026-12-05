@@ -59,7 +59,7 @@ iPhone 应用 `com.macrzhou.gongji`，App Store ID 6813850865。依据工迹 `Go
 
 - 本机保存照片、项目、拍摄位置和 PDF。主动导入、相册写入、定位和听写分别使用对应系统功能。Apple 地图服务处理地址和附近地点查询。
 - 正式版默认启用 Firebase Analytics 和 Crashlytics。自定义事件仅固定类别和计数，不向 Firebase 传送照片、位置、报告或表单内容。无广告。StoreKit 管理订阅，本机钥匙串记录免费额度。
-- `/zh/app/gongji/privacy/` 与 `/en/app/gongji/privacy/` 为政策，去掉末尾 `privacy/` 即为同语言帮助页。
+- 隐私说明 1.1 明确首次使用需允许相机与定位。政策路径为 `/{zh,en,ja,ko,de,es-ES,es-MX,pt-BR}/app/gongji/privacy/`，去掉末尾 `privacy/` 即为同语言帮助页。
 
 ## 网站
 

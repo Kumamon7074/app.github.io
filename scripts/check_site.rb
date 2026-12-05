@@ -170,15 +170,30 @@ translations.each do |translation|
   end
 end
 abort 'Shengye translations have different dates or versions' unless policy_metadata.uniq.length == 1 && policy_metadata.first == ['2026-09-23', '1.4']
-%w[en zh].each do |language|
-  base = "#{language}/app/gongji/"
-  other = language == 'en' ? 'zh' : 'en'
-  guide = documents.fetch(File.join(output, base, 'index.html'))
-  policy = documents.fetch(File.join(output, base, 'privacy/index.html'))
-  abort "Missing Gongji policy link: #{language}" unless guide.at_css("main a[href='/#{base}privacy/']")
-  abort "Missing Gongji guide link: #{language}" unless policy.at_css("article a[href='/#{base}']")
-  abort "Wrong Gongji policy language: #{language}" unless policy.at_css("link[hreflang='#{other}']")&.[]('href') == "#{origin}/#{other}/app/gongji/privacy/"
-  abort "Wrong Gongji policy scope: #{language}" unless policy.at_css('article').text.include?('com.macrzhou.gongji')
+gongji_languages = %w[zh en ja ko de es-ES es-MX pt-BR]
+gongji_languages.each do |language|
+  base = "/#{language}/app/gongji/"
+  ['', 'privacy/'].each do |suffix|
+    url = base + suffix
+    doc = documents.fetch(File.join(output, url, 'index.html'))
+    abort "Wrong Gongji page: #{url}" unless doc.at_css('html')['lang'] == language &&
+      doc.at_css('link[rel=canonical]')['href'] == origin + url && sitemap.include?(origin + url)
+    target = suffix.empty? ? base + 'privacy/' : base
+    abort "Missing Gongji cross-link: #{url}" unless doc.at_css("main a[href='#{target}']")
+    abort "Wrong Gongji brand: #{url}" unless doc.at_css('.eyebrow').text == (language == 'zh' ? '工迹' : 'Gongji')
+    gongji_languages.each do |other|
+      path = "/#{other}/app/gongji/#{suffix}"
+      abort "Wrong Gongji translation: #{url}/#{other}" unless
+        doc.at_css("link[hreflang='#{other}']")&.[]('href') == origin + path &&
+        doc.at_css("a.language-option[lang='#{other}']")&.[]('href') == path
+    end
+    next if suffix.empty?
+    %w[com.macrzhou.gongji Firebase Analytics Crashlytics StoreKit EXIF GPS].each do |term|
+      abort "Missing Gongji disclosure: #{url}/#{term}" unless doc.at_css('article').text.include?(term)
+    end
+    abort "Wrong Gongji contents: #{url}" unless
+      doc.css('.policy-toc li a').map(&:text) == doc.css('article h2').map(&:text)
+  end
 end
 
 puts "Site checks passed: #{documents.length} pages, unified identity/email, five-language policies, internal links/anchors, reciprocal hreflang, policy reuse and no scripts."

@@ -46,6 +46,31 @@ shengye-privacy:
   - lang: es
     label: Español
     url: /es/app/shengye/privacy/
+gongji-guide:
+  - lang: zh
+    label: 简体中文
+    url: /zh/app/gongji/
+  - lang: en
+    label: English
+    url: /en/app/gongji/
+  - lang: ja
+    label: 日本語
+    url: /ja/app/gongji/
+  - lang: ko
+    label: 한국어
+    url: /ko/app/gongji/
+  - lang: de
+    label: Deutsch
+    url: /de/app/gongji/
+  - lang: es-ES
+    label: Español (España)
+    url: /es-ES/app/gongji/
+  - lang: es-MX
+    label: Español (México)
+    url: /es-MX/app/gongji/
+  - lang: pt-BR
+    label: Português (Brasil)
+    url: /pt-BR/app/gongji/
 gongji-privacy:
   - lang: zh
     label: 简体中文
@@ -53,3 +78,21 @@ gongji-privacy:
   - lang: en
     label: English
     url: /en/app/gongji/privacy/
+  - lang: ja
+    label: 日本語
+    url: /ja/app/gongji/privacy/
+  - lang: ko
+    label: 한국어
+    url: /ko/app/gongji/privacy/
+  - lang: de
+    label: Deutsch
+    url: /de/app/gongji/privacy/
+  - lang: es-ES
+    label: Español (España)
+    url: /es-ES/app/gongji/privacy/
+  - lang: es-MX
+    label: Español (México)
+    url: /es-MX/app/gongji/privacy/
+  - lang: pt-BR
+    label: Português (Brasil)
+    url: /pt-BR/app/gongji/privacy/

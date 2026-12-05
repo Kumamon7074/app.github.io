@@ -10,7 +10,7 @@
 - 超级计算器 / Smart Calculator：独立中英文隐私政策，App Store ID 1322880549。
 - 文件匣 / FileNook（旧名文件夹 / Folder）：简体中文、繁体中文、英文、日语、韩语隐私政策与使用条款，App Store ID 1563518405。区分已发布旧版与 3.0.0；3.0.0 正式版默认启用 Firebase 统计与崩溃诊断，免费版使用 Google 广告。
 - 声页 / Shengye：中文、英文、日语、韩语、西班牙语隐私政策，App Store ID 1241562587。当前政策 1.4 说明本地录音、设备端转文字、可选 iCloud、广告、购买、删除，以及不依赖广告资格的 Firebase 产品统计；Crashlytics / Performance 继续停用。
-- 工迹 / Gongji 提供中英文隐私说明与使用帮助。中文位于 `/zh/app/gongji/`，英文位于 `/en/app/gongji/`。
+- 工迹 / Gongji 使用帮助位于 `/<语言>/app/gongji/`，隐私说明在其下的 `privacy/`。支持 zh、en、ja、ko、de、es-ES、es-MX、pt-BR。每页可切换语言，同语言的帮助与隐私互链。
 - 网站隐私：说明本站无主动广告/分析脚本，以及腾讯云托管时的必要网络与安全处理。
 - 旧 /en/privacy/、/zh/privacy/ 保留为兼容页，明确适用软件，复用政策正文。
 - 旧媒体指南与通用使用条款已移除；新的使用条款只放在本应用路径下，不将旧链接重定向到另一款软件。
@@ -78,4 +78,4 @@
 | 日本語 | [ポリシー](https://apps.vanto.space/ja/app/folder/privacy/) | [利用規約](https://apps.vanto.space/ja/app/folder/terms/) |
 | 한국어 | [처리방침](https://apps.vanto.space/ko/app/folder/privacy/) | [이용약관](https://apps.vanto.space/ko/app/folder/terms/) |
 
-文件匣 App 内入口按应用语言跳转，其他语言回退英文；未翻译的站点总目录和网站隐私页明确标注英语。检查脚本覆盖 26 页、目录与内链、语言切换、互引 hreflang 和 sitemap。网页发布不自动修改商店后台或第三方数据设置。
+文件匣 App 内入口按应用语言跳转，其他语言回退英文；未翻译的站点总目录和网站隐私页明确标注英语。检查脚本覆盖 42 页、目录与内链、语言切换、互引 hreflang 和 sitemap。网页发布不自动修改商店后台或第三方数据设置。

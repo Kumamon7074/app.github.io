@@ -12,8 +12,8 @@
 
 ## 发布
 
-1. 在仓库根目录运行 `bundle exec jekyll build`、`bundle exec ruby scripts/check_site.rb`，核对 26 个政策页面和 93 个 Vanto 页面。确认工作区与待发布提交一致。
-2. 仅打包 `_site/` 公开产物，生成逐文件 SHA-256 清单；`deployment/`、源码、凭据和内部文档不得进入站点目录。经腾讯云 OrcaTerm 上传到独立暂存目录。
+1. 在仓库根目录运行 `bundle exec jekyll build`、`bundle exec ruby scripts/check_site.rb`，核对 42 个平台页面和 93 个 Vanto 页面。确认工作区与待发布提交一致。
+2. 仅打包 `_site/` 公开产物，生成逐文件 SHA-256 清单；`deployment/`、源码、凭据和内部文档不得进入站点目录。通过腾讯云 OrcaTerm 或已验证主机身份的 SSH 上传到独立暂存目录。
 3. 解包到新的 `releases/<批次>/`，拒绝路径越界和归档中的符号链接；核对清单、页面数量及关键政策文件。保留旧版本。
 4. 首次部署先备份完整 Caddyfile，将本目录的站点块追加到候选配置，用运行中的同版本 Caddy `validate` 验证；原配置若已变化，停止并重新核对。验证通过才保留 inode 写入并 reload。后续只切换 `current` 无需重载配置。
 5. 首次切换只将 DNSPod 的 `apps` CNAME `kumamon7074.github.io` 改为 A `1.12.226.45`（TTL 600）。Caddy 自动申请并续期 HTTPS 证书；验证证书、公开解析及 HTTPS 就绪。其他记录不动。

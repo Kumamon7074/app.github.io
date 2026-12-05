@@ -1,15 +1,45 @@
 - id: local
   en: On-device data
   zh: 本机资料
+  ja: "端末に保存するデータ"
+  ko: "기기 저장"
+  de: "Daten auf dem Gerät"
+  es-ES: "Datos en el dispositivo"
+  es-MX: "Datos en el dispositivo"
+  pt-BR: "Dados no aparelho"
 - id: permissions
   en: Capture and permissions
   zh: 拍摄与权限
+  ja: "撮影とアクセス許可"
+  ko: "촬영과 권한"
+  de: "Berechtigungen"
+  es-ES: "Permisos"
+  es-MX: "Permisos"
+  pt-BR: "Permissões"
 - id: services
   en: Analytics and subscriptions
   zh: 统计和订阅
+  ja: "利用状況と購入"
+  ko: "통계와 구독"
+  de: "Analyse und Abos"
+  es-ES: "Estadísticas y suscripciones"
+  es-MX: "Estadísticas y suscripciones"
+  pt-BR: "Estatísticas e assinaturas"
 - id: control
   en: Sharing and deletion
   zh: 分享与删除
+  ja: "共有と削除"
+  ko: "공유와 삭제"
+  de: "Teilen und Löschen"
+  es-ES: "Compartir y eliminar"
+  es-MX: "Compartir y eliminar"
+  pt-BR: "Compartilhar e apagar"
 - id: contact
   en: Contact
   zh: 联系我们
+  ja: "お問い合わせ"
+  ko: "문의"
+  de: "Kontakt"
+  es-ES: "Contacto"
+  es-MX: "Contacto"
+  pt-BR: "Contato"
