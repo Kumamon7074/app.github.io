@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign ui_lang = page.ui_lang | default: page.lang %}
+{% assign ui_lang = page.ui_lang | default: page.lang -%}
 {% assign ui = site.data.ui[ui_lang] %}
 <header class="page-heading policy-heading">
   <p class="eyebrow">{{ page.app_name }}</p>
