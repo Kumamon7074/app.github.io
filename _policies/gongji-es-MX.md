@@ -9,9 +9,9 @@ ui_lang: es
 permalink: /es-MX/app/gongji/privacy/
 translation_group: gongji-privacy
 sections: gongji_policy_sections
-updated: "2026-12-05"
-policy_version: "1.1"
-description: "Las fotos y los reportes se guardan en el iPhone. Firebase registra datos de uso y fallos."
+updated: "2026-12-06"
+policy_version: "1.2"
+description: "Las fotos y los reportes se guardan en el iPhone. El análisis y los reportes de fallas son opcionales."
 ---
 
 ## Datos en el dispositivo {#local}
@@ -20,13 +20,13 @@ Gongji para iPhone (`com.macrzhou.gongji`), del equipo de Vanto, no requiere cue
 
 ## Permisos {#permissions}
 
-Al empezar se requiere acceso a la cámara y a la ubicación. Si la marca de agua incluye el lugar, Gongji consulta la ubicación mientras el visor está abierto. Al buscar direcciones o lugares cercanos, Apple puede recibir la ubicación y los términos de búsqueda.
+Puedes empezar sin conceder permisos. La cámara se usa para tomar fotos y la ubicación se usa en las marcas de agua y para buscar lugares cercanos. Si la marca de agua incluye el lugar, Gongji consulta la ubicación mientras el visor está abierto. Al buscar direcciones o lugares cercanos, Apple puede recibir la ubicación y los términos de búsqueda.
 
 Solo se importan las imágenes que eliges. Para guardarlas en Fotos se pide permiso para añadir imágenes. El micrófono solo se usa al dictar. El audio se transcribe en el dispositivo y no se guarda. Puedes cambiar los permisos en Configuración del iPhone.
 
 ## Estadísticas y suscripciones {#services}
 
-Firebase Analytics y Crashlytics están activos por defecto en la versión publicada. Google puede procesar el identificador de la instancia de la app, datos del dispositivo y del sistema, eventos de uso, fallos y la región aproximada según la dirección IP. Gongji no usa identificadores publicitarios ni de nombre real. No envía fotos, coordenadas de captura, proyectos ni textos a Firebase.
+El análisis y los reportes de fallas están desactivados de forma predeterminada. Puedes cambiarlos en Configuración → Privacidad. Si los activas, Firebase Analytics y Crashlytics pueden procesar eventos de uso, diagnóstico y compra de suscripciones. Desactivar la opción detiene la recopilación posterior. Usa el contacto de abajo para preguntar por la conservación o pedir la eliminación de datos enviados. Google puede procesar el identificador de la instancia de la app, datos del dispositivo y del sistema, eventos de uso, fallos y la región aproximada según la dirección IP. Gongji no usa identificadores publicitarios ni de nombre real. No envía fotos, coordenadas de captura, proyectos ni textos a Firebase.
 
 Apple StoreKit gestiona compras, renovaciones y restauraciones. Gongji comprueba las transacciones y el acceso a Pro, y registra el uso del cupo gratuito en el llavero del dispositivo.
 

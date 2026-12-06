@@ -8,9 +8,9 @@ lang: de
 permalink: /de/app/gongji/privacy/
 translation_group: gongji-privacy
 sections: gongji_policy_sections
-updated: "2026-12-05"
-policy_version: "1.1"
-description: "Fotos und Berichte liegen auf dem iPhone. Firebase erfasst Nutzungs- und Absturzdaten."
+updated: "2026-12-06"
+policy_version: "1.2"
+description: "Fotos und Berichte liegen auf dem iPhone. Nutzungsanalyse und Absturzdiagnose sind optional."
 ---
 
 ## Daten auf dem Gerät {#local}
@@ -19,13 +19,13 @@ Gongji für iPhone (`com.macrzhou.gongji`) vom Vanto-Team erfordert kein Konto. 
 
 ## Berechtigungen {#permissions}
 
-Bei der Einrichtung sind Kamera- und Standortzugriff erforderlich. Ist die Ortsangabe im Wasserzeichen aktiv, ermittelt Gongji bei geöffnetem Sucher den Standort. Bei der Adress- und Umgebungssuche können Standort und Suchbegriffe an Apple gehen.
+Du kannst ohne Berechtigungen beginnen. Die Kamera wird zum Fotografieren benötigt, der Standort für Wasserzeichen und die Umgebungssuche. Ist die Ortsangabe im Wasserzeichen aktiv, ermittelt Gongji bei geöffnetem Sucher den Standort. Bei der Adress- und Umgebungssuche können Standort und Suchbegriffe an Apple gehen.
 
 Gongji importiert nur ausgewählte Bilder und fragt beim Speichern nach der Erlaubnis, Bilder zu „Fotos“ hinzuzufügen. Das Mikrofon wird nur beim Diktieren genutzt. Die Spracherkennung läuft auf dem Gerät, Aufnahmen werden nicht gespeichert. Berechtigungen kannst du in den iPhone-Einstellungen ändern.
 
 ## Analyse und Abos {#services}
 
-Firebase Analytics und Crashlytics sind in der veröffentlichten App standardmäßig aktiv. Google kann die App-Instanz-ID, Geräte- und Systemdaten, Nutzungsereignisse, Absturzberichte und die aus der IP-Adresse geschätzte Region verarbeiten. Gongji verwendet keine Klarnamen- oder Werbe-ID und sendet weder Fotos noch Aufnahmekoordinaten, Projektdaten oder Texte an Firebase.
+Nutzungsanalyse und Absturzdiagnose sind standardmäßig aus. Du kannst sie unter Einstellungen → Datenschutz jederzeit ein- und ausschalten. Wenn sie aktiv sind, können Firebase Analytics und Crashlytics Nutzungs-, Diagnose- und Abokaufereignisse verarbeiten. Beim Ausschalten endet die weitere Erfassung. Fragen zur Aufbewahrung und Löschanfragen kannst du an die unten genannte Adresse senden. Google kann die App-Instanz-ID, Geräte- und Systemdaten, Nutzungsereignisse, Absturzberichte und die aus der IP-Adresse geschätzte Region verarbeiten. Gongji verwendet keine Klarnamen- oder Werbe-ID und sendet weder Fotos noch Aufnahmekoordinaten, Projektdaten oder Texte an Firebase.
 
 Apple StoreKit wickelt Käufe, Verlängerungen und Wiederherstellungen ab. Gongji prüft Transaktionen und Ansprüche und zählt Gratisexporte im Schlüsselbund des Geräts.
 
