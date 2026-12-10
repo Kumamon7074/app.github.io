@@ -64,3 +64,16 @@
   support:
     en: /en/app/gongji/
     zh: /zh/app/gongji/
+- id: docfolio
+  name:
+    en: DocFolio
+    zh: 文证夹
+  description:
+    en: Scan on iPhone, make watermarked ID copies and export PDFs on your device.
+    zh: 在 iPhone 上扫描文稿、制作带用途水印的证件副本，本机处理并导出 PDF。
+  policy:
+    en: /en/app/docfolio/privacy/
+    zh: /zh/app/docfolio/privacy/
+  support:
+    en: /en/app/docfolio/
+    zh: /zh/app/docfolio/

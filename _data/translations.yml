@@ -96,3 +96,23 @@ gongji-privacy:
   - lang: pt-BR
     label: Português (Brasil)
     url: /pt-BR/app/gongji/privacy/
+docfolio-support:
+  - lang: en
+    label: English
+    url: /en/app/docfolio/
+  - lang: zh
+    label: 简体中文
+    url: /zh/app/docfolio/
+  - lang: zh-Hant
+    label: 繁體中文
+    url: /zh-Hant/app/docfolio/
+docfolio-privacy:
+  - lang: en
+    label: English
+    url: /en/app/docfolio/privacy/
+  - lang: zh
+    label: 简体中文
+    url: /zh/app/docfolio/privacy/
+  - lang: zh-Hant
+    label: 繁體中文
+    url: /zh-Hant/app/docfolio/privacy/
