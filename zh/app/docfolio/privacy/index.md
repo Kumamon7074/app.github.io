@@ -22,7 +22,7 @@ description: 了解文稿、购买记录与崩溃诊断的处理方式。
 
 ## 崩溃诊断
 
-为排查闪退，App 使用 Google Firebase Crashlytics 联网发送崩溃诊断。报告可能包含崩溃调用栈、App 与系统版本、设备信息及 SDK 使用的安装标识。App 不附加扫描件、OCR 文字、PDF 文件、自定义日志或账户标识。Firebase Analytics 已关闭，不使用这些数据投放广告或进行跨 App 追踪。[Firebase 数据处理说明](https://firebase.google.com/support/privacy/)。
+为排查闪退，App 使用 Google Firebase Crashlytics 联网发送崩溃诊断。报告可能包含崩溃调用栈、App 与系统版本、设备信息及 SDK 使用的安装标识。相关 Firebase 组件还会分析报告传输的技术诊断数据，以了解发送是否可靠。App 不附加扫描件、OCR 文字、PDF 文件、自定义日志或账户标识。Firebase Analytics 已关闭，不使用这些数据投放广告或进行跨 App 追踪。[Firebase 数据处理说明](https://firebase.google.com/support/privacy/)。
 
 ## 购买与联系
 

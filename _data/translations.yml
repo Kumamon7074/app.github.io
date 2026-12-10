@@ -97,6 +97,15 @@ gongji-privacy:
     label: Português (Brasil)
     url: /pt-BR/app/gongji/privacy/
 docfolio-support:
+  - lang: ja
+    label: 日本語
+    url: /ja/app/docfolio/
+  - lang: ko
+    label: 한국어
+    url: /ko/app/docfolio/
+  - lang: es-ES
+    label: Español (España)
+    url: /es-ES/app/docfolio/
   - lang: en
     label: English
     url: /en/app/docfolio/
@@ -107,6 +116,15 @@ docfolio-support:
     label: 繁體中文
     url: /zh-Hant/app/docfolio/
 docfolio-privacy:
+  - lang: ja
+    label: 日本語
+    url: /ja/app/docfolio/privacy/
+  - lang: ko
+    label: 한국어
+    url: /ko/app/docfolio/privacy/
+  - lang: es-ES
+    label: Español (España)
+    url: /es-ES/app/docfolio/privacy/
   - lang: en
     label: English
     url: /en/app/docfolio/privacy/

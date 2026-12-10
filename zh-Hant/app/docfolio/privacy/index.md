@@ -22,7 +22,7 @@ description: 瞭解文件、購買紀錄與當機診斷的處理方式。
 
 ## 當機診斷
 
-為排查閃退，App 使用 Google Firebase Crashlytics 連網傳送當機診斷。報告可能包含當機呼叫堆疊、App 與系統版本、裝置資訊及 SDK 使用的安裝識別碼。App 不附加掃描檔、OCR 文字、PDF 檔案、自訂記錄或帳號識別碼。Firebase Analytics 已關閉，不使用這些資料投放廣告或進行跨 App 追蹤。[Firebase 資料處理說明](https://firebase.google.com/support/privacy/)。
+為排查閃退，App 使用 Google Firebase Crashlytics 連網傳送當機診斷。報告可能包含當機呼叫堆疊、App 與系統版本、裝置資訊及 SDK 使用的安裝識別碼。相關 Firebase 元件也會分析報告傳輸的技術診斷資料，以瞭解傳送是否可靠。App 不附加掃描檔、OCR 文字、PDF 檔案、自訂記錄或帳號識別碼。Firebase Analytics 已關閉，不使用這些資料投放廣告或進行跨 App 追蹤。[Firebase 資料處理說明](https://firebase.google.com/support/privacy/)。
 
 ## 購買與聯絡
 

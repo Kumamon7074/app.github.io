@@ -22,7 +22,7 @@ You choose whether and where to share, print or save a document or an encrypted 
 
 ## Crash diagnostics
 
-DocFolio uses Google Firebase Crashlytics to send crash reports over the network to investigate failures. Reports can contain a crash stack trace, app and OS versions, device information and installation identifiers used by the SDK. DocFolio does not attach scans, OCR text, PDF files, custom logs or account identifiers. Firebase Analytics is disabled. The app does not use these data for advertising or cross-app tracking. [Firebase data handling](https://firebase.google.com/support/privacy/).
+DocFolio uses Google Firebase Crashlytics to send crash reports over the network to investigate failures. Reports can contain a crash stack trace, app and OS versions, device information and installation identifiers used by the SDK. Firebase components also process technical diagnostics to analyse the reliability of report delivery. DocFolio does not attach scans, OCR text, PDF files, custom logs or account identifiers. Firebase Analytics is disabled. The app does not use these data for advertising or cross-app tracking. [Firebase data handling](https://firebase.google.com/support/privacy/).
 
 ## Purchases and contact
 
