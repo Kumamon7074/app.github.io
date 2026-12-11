@@ -24,5 +24,5 @@ description: iPhone で書類をスキャン、保存、共有する方法。
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[プライバシーポリシー](/ja/app/docfolio/privacy/)
+[プライバシーポリシー](/ja/app/docfolio/privacy/) · [利用規約](/ja/app/docfolio/terms/)
 </div>

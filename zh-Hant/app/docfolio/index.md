@@ -24,5 +24,5 @@ description: 在 iPhone 上掃描、儲存與分享文件。
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[隱私權政策](/zh-Hant/app/docfolio/privacy/)
+[隱私權政策](/zh-Hant/app/docfolio/privacy/) · [使用條款](/zh-Hant/app/docfolio/terms/)
 </div>

@@ -25,5 +25,5 @@ Antes de cambiar de teléfono, exporta una copia cifrada desde Ajustes y guarda 
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[Política de privacidad](/es-ES/app/docfolio/privacy/)
+[Política de privacidad](/es-ES/app/docfolio/privacy/) · [Términos de uso](/es-ES/app/docfolio/terms/)
 </div>

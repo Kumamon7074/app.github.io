@@ -24,5 +24,5 @@ description: 在 iPhone 上扫描、保存和分享文稿。
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[隐私政策](/zh/app/docfolio/privacy/)
+[隐私政策](/zh/app/docfolio/privacy/) · [使用条款](/zh/app/docfolio/terms/)
 </div>

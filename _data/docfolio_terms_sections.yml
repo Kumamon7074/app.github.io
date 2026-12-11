@@ -1,0 +1,35 @@
+- id: scope
+  zh: 适用范围
+  zh-Hant: 適用範圍
+  en: Scope
+  ja: 適用範囲
+  ko: 적용 범위
+  es-ES: Ámbito de aplicación
+- id: use
+  zh: 扫描与分享
+  zh-Hant: 掃描與分享
+  en: Scanning and sharing
+  ja: スキャンと共有
+  ko: 스캔 및 공유
+  es-ES: Escaneo y contenido compartido
+- id: purchases
+  zh: Pro 购买
+  zh-Hant: Pro 購買
+  en: Pro purchases
+  ja: Pro の購入
+  ko: Pro 구입
+  es-ES: Compra de Pro
+- id: backups
+  zh: 文件与备份
+  zh-Hant: 文件與備份
+  en: Files and backups
+  ja: 書類とバックアップ
+  ko: 문서 및 백업
+  es-ES: Archivos y copias de seguridad
+- id: contact
+  zh: 联系与更新
+  zh-Hant: 聯絡與更新
+  en: Contact and updates
+  ja: お問い合わせと更新
+  ko: 문의 및 변경
+  es-ES: Contacto y actualizaciones

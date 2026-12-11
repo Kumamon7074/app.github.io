@@ -24,5 +24,5 @@ description: iPhone에서 문서를 스캔하고 저장하거나 공유하는 �
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[개인정보 처리방침](/ko/app/docfolio/privacy/)
+[개인정보 처리방침](/ko/app/docfolio/privacy/) · [이용약관](/ko/app/docfolio/terms/)
 </div>

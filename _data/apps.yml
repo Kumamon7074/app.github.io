@@ -74,6 +74,9 @@
   policy:
     en: /en/app/docfolio/privacy/
     zh: /zh/app/docfolio/privacy/
+  terms:
+    en: /en/app/docfolio/terms/
+    zh: /zh/app/docfolio/terms/
   support:
     en: /en/app/docfolio/
     zh: /zh/app/docfolio/

@@ -24,5 +24,5 @@ Use the backup option in Settings before replacing your phone. Store the exporte
 
 [{{ site.contact_email }}](mailto:{{ site.contact_email }}?subject=DocFolio)
 
-[Privacy Policy](/en/app/docfolio/privacy/)
+[Privacy Policy](/en/app/docfolio/privacy/) · [Terms of Use](/en/app/docfolio/terms/)
 </div>

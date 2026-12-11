@@ -1,0 +1,28 @@
+- id: local
+  zh: 文稿与设备权限
+  zh-Hant: 文件與裝置權限
+  en: Documents and device permissions
+  ja: 書類とアクセス許可
+  ko: 문서와 기기 권한
+  es-ES: Documentos y permisos
+- id: sharing
+  zh: 分享与保留
+  zh-Hant: 分享與保留
+  en: Sharing and retention
+  ja: 共有と削除
+  ko: 공유와 삭제
+  es-ES: Uso compartido y conservación
+- id: diagnostics
+  zh: 崩溃诊断
+  zh-Hant: 當機診斷
+  en: Crash diagnostics
+  ja: 診断データ
+  ko: 진단 데이터
+  es-ES: Datos de diagnóstico
+- id: contact
+  zh: 购买与联系
+  zh-Hant: 購買與聯絡
+  en: Purchases and contact
+  ja: 購入と連絡先
+  ko: 구매와 연락처
+  es-ES: Compras y contacto
